@@ -256,6 +256,4 @@ For local password-reset testing, the application writes reset links to `C:\xamp
 
 The current version focuses on the ten-table database integration and core student-community workflows. Image uploads, attachments, post sharing, notification preferences and the report queue are not implemented. The landing page contains illustrative sample content. Password-reset email delivery is not configured. The original MySQL package passed PHP syntax checks, but full browser and database integration testing was not independently verified during preparation of this README.
 
-## 8. GitHub submission
 
-Keep this README.md at the root of the GitHub repository alongside the PHP files, CSS and schema.sql. Include the complete source code and database creation script, but do not commit real database passwords, exported personal data, session files or password-reset logs. Submit the GitHub repository URL and ensure the instructor has access.
